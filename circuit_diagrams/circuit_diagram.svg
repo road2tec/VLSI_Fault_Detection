@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<rect width="1500" height="900" fill="white"/>
+<text x="20" y="28" text-anchor="start" fill="#111" font-size="16" font-weight="600">Circuit diagram: low-voltage DC only. Matches firmware/VLSI_Fault_Detection/config.h</text>
+<rect x="20" y="75" width="120" height="70" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="80.0" y="98.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">DC supply</text>
+<text x="80.0" y="114.0" text-anchor="middle" fill="#111" font-size="13">12.0 V</text>
+<text x="80.0" y="130.0" text-anchor="middle" fill="#111" font-size="13">limit 1.5 A</text>
+<polyline points="140,110 170,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="170" y="92" width="80" height="36" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="210.0" y="114.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">F1 2 A</text>
+<polyline points="250,110 290,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="290" y="75" width="150" height="70" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="365.0" y="98.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">ACS712-05B</text>
+<text x="365.0" y="114.0" text-anchor="middle" fill="#111" font-size="13">IP+  →  IP−</text>
+<text x="365.0" y="130.0" text-anchor="middle" fill="#111" font-size="13">VCC 5 V</text>
+<polyline points="440,110 500,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="500" y="75" width="140" height="70" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="570.0" y="98.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Relay module</text>
+<text x="570.0" y="114.0" text-anchor="middle" fill="#111" font-size="13">COM  →  NO</text>
+<text x="570.0" y="130.0" text-anchor="middle" fill="#111" font-size="13">(open = off)</text>
+<polyline points="640,110 690,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="690" y="86" width="140" height="48" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="760.0" y="106.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Rd 4.7 Ω 10 W</text>
+<text x="760.0" y="122.0" text-anchor="middle" fill="#111" font-size="13">S3 across (closed)</text>
+<polyline points="830,110 870,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="870" y="86" width="150" height="48" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="945.0" y="106.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Rc 0–50 Ω rheostat</text>
+<text x="945.0" y="122.0" text-anchor="middle" fill="#111" font-size="13">S4 across (closed)</text>
+<polyline points="1020,110 1130,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="1080" cy="110" r="4" fill="#111"/>
+<text x="1080" y="96" text-anchor="middle" fill="#111" font-size="13" font-weight="600">LOAD NODE</text>
+<rect x="1130" y="90" width="100" height="40" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="1180.0" y="114.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">S1 (closed)</text>
+<polyline points="1230,110 1420,110" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="1260" cy="110" r="4" fill="#111"/>
+<polyline points="1260,110 1260,170" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="1222" y="170" width="76" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="1260.0" y="203.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Load RL</text>
+<text x="1260.0" y="219.0" text-anchor="middle" fill="#111" font-size="13">100 / 47</text>
+<text x="1260.0" y="235.0" text-anchor="middle" fill="#111" font-size="13">/ 22 Ω</text>
+<polyline points="1260,260 1260,300" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="1340" cy="110" r="4" fill="#111"/>
+<polyline points="1340,110 1340,170" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="1302" y="170" width="76" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="1340.0" y="203.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">S2 +</text>
+<text x="1340.0" y="219.0" text-anchor="middle" fill="#111" font-size="13">0.5 Ω</text>
+<text x="1340.0" y="235.0" text-anchor="middle" fill="#111" font-size="13">5 W</text>
+<polyline points="1340,260 1340,300" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="1420" cy="110" r="4" fill="#111"/>
+<polyline points="1420,110 1420,170" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="1382" y="170" width="76" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="1420.0" y="203.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">S5 +</text>
+<text x="1420.0" y="219.0" text-anchor="middle" fill="#111" font-size="13">15 Ω</text>
+<text x="1420.0" y="235.0" text-anchor="middle" fill="#111" font-size="13">25 W</text>
+<polyline points="1420,260 1420,300" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="80,300 1420,300" fill="none" stroke="#111" stroke-width="3"/>
+<polyline points="80,145 80,300" fill="none" stroke="#111" stroke-width="3"/>
+<polyline points="80,300 80,308" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="68,308 92,308" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="72,313 88,313" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="76,318 84,318" fill="none" stroke="#111" stroke-width="2"/>
+<text x="100" y="325" text-anchor="start" fill="#111" font-size="13">STAR GROUND: every return wire comes to this one point</text>
+<text x="1420" y="325" text-anchor="end" fill="#475569" font-size="13">S2 short, S5 over-current: normally OPEN</text>
+<rect x="640" y="440" width="220" height="400" rx="4" fill="#eef2ff" stroke="#111" stroke-width="1.5"/>
+<text x="750.0" y="636.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">ESP32 DevKit</text>
+<text x="750.0" y="652.0" text-anchor="middle" fill="#111" font-size="13">(powered by USB)</text>
+<text x="648" y="475" text-anchor="start" fill="#111" font-size="13" font-weight="600">GPIO34</text>
+<text x="648" y="555" text-anchor="start" fill="#111" font-size="13" font-weight="600">GPIO35</text>
+<text x="648" y="635" text-anchor="start" fill="#111" font-size="13" font-weight="600">GPIO33</text>
+<text x="648" y="715" text-anchor="start" fill="#111" font-size="13" font-weight="600">GPIO32</text>
+<text x="852" y="505" text-anchor="end" fill="#111" font-size="13" font-weight="600">GPIO25</text>
+<text x="852" y="605" text-anchor="end" fill="#111" font-size="13" font-weight="600">GPIO13</text>
+<text x="750" y="822" text-anchor="middle" fill="#111" font-size="13">VIN = 5 V out, GND</text>
+<polyline points="1080,110 1080,380 180,380 180,470 210,470" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="210" y="455" width="100" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="260.0" y="474.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">30 kΩ 1%</text>
+<polyline points="310,470 640,470" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="380" cy="470" r="4" fill="#111"/>
+<polyline points="380,470 380,480" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="340" y="480" width="80" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="380.0" y="499.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">7.5 kΩ</text>
+<polyline points="380,510 380,518" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="368,518 392,518" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="372,523 388,523" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="376,528 384,528" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="480" cy="470" r="4" fill="#111"/>
+<polyline points="480,470 480,480" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="445" y="480" width="70" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="480.0" y="499.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">100 nF</text>
+<polyline points="480,510 480,518" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="468,518 492,518" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="472,523 488,523" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="476,528 484,528" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="30" y="532" width="150" height="36" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="105.0" y="554.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">ACS712 OUT</text>
+<polyline points="180,550 210,550" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="210" y="535" width="100" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="260.0" y="554.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">10 kΩ</text>
+<polyline points="310,550 640,550" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="380" cy="550" r="4" fill="#111"/>
+<polyline points="380,550 380,560" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="340" y="560" width="80" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="380.0" y="579.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">18 kΩ</text>
+<polyline points="380,590 380,598" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="368,598 392,598" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="372,603 388,603" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="376,608 384,608" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="480" cy="550" r="4" fill="#111"/>
+<polyline points="480,550 480,560" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="440" y="560" width="80" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="480.0" y="579.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">100 nF</text>
+<polyline points="480,590 480,598" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="468,598 492,598" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="472,603 488,603" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="476,608 484,608" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="30" y="612" width="150" height="36" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="105.0" y="634.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">5 V (VIN)</text>
+<polyline points="180,630 210,630" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="210" y="615" width="100" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="260.0" y="634.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">10 kΩ</text>
+<polyline points="310,630 640,630" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="380" cy="630" r="4" fill="#111"/>
+<polyline points="380,630 380,640" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="340" y="640" width="80" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="380.0" y="659.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">10 kΩ</text>
+<polyline points="380,670 380,678" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="368,678 392,678" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="372,683 388,683" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="376,688 384,688" fill="none" stroke="#111" stroke-width="2"/>
+<rect x="30" y="692" width="150" height="36" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="105.0" y="714.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">LM35 OUT (VS 5 V)</text>
+<polyline points="180,710 210,710" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="210" y="695" width="100" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="260.0" y="714.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">1 kΩ</text>
+<polyline points="310,710 640,710" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<circle cx="380" cy="710" r="4" fill="#111"/>
+<polyline points="380,710 380,720" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="340" y="720" width="80" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="380.0" y="739.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">100 nF</text>
+<polyline points="380,750 380,758" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="368,758 392,758" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="372,763 388,763" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="376,768 384,768" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="480" cy="710" r="4" fill="#111"/>
+<polyline points="480,710 480,720" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="440" y="720" width="80" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="480.0" y="739.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">100 kΩ</text>
+<polyline points="480,750 480,758" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="468,758 492,758" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="472,763 488,763" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="476,768 484,768" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="860,500 1000,500" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="1000" y="470" width="170" height="60" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="1085.0" y="496.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Relay module IN</text>
+<text x="1085.0" y="512.0" text-anchor="middle" fill="#111" font-size="13">VCC 5 V, GND</text>
+<circle cx="930" cy="500" r="4" fill="#111"/>
+<polyline points="930,500 930,510" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="895" y="510" width="70" height="30" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="930.0" y="529.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">10 kΩ</text>
+<polyline points="930,540 930,548" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="918,548 942,548" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="922,553 938,553" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="926,558 934,558" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="860,600 1000,600" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="1000" y="580" width="170" height="40" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="1085.0" y="604.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Reset push-button</text>
+<polyline points="1170,600 1200,600" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="1200,600 1200,608" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="1188,608 1212,608" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="1192,613 1208,613" fill="none" stroke="#111" stroke-width="2"/>
+<polyline points="1196,618 1204,618" fill="none" stroke="#111" stroke-width="2"/>
+<text x="1000" y="700" text-anchor="start" fill="#475569" font-size="13">Decoupling: 10 µF across 5 V and GND near the sensors.</text>
+<text x="1000" y="722" text-anchor="start" fill="#475569" font-size="13">LM35 body fixed to the load resistor heatsink.</text>
+<text x="1000" y="744" text-anchor="start" fill="#475569" font-size="13">Sensor-failure test: unplug a sense wire at the SOURCE end,</text>
+<text x="1000" y="762" text-anchor="start" fill="#475569" font-size="13">so the pull-down resistors stay on the ESP32 pin.</text>
+<text x="1000" y="790" text-anchor="start" fill="#475569" font-size="13">Red: load current. Blue: signals. Black: ground.</text>
+</svg>

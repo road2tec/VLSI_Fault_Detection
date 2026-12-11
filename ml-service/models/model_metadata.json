@@ -1,0 +1,26 @@
+{
+ "version": "1.0.0",
+ "selected_model": "random_forest",
+ "trained_at": "2026-12-10T07:18:15.451661+00:00",
+ "source": "Trained for this project. No public pretrained model matching the 18-feature, 8-class specification was found.",
+ "license": "Part of this project; no third-party model weights.",
+ "training_data": "synthetic (physics-based simulator)",
+ "samples": 6000,
+ "train": 4200,
+ "validation": 900,
+ "test": 900,
+ "split": "by recording session",
+ "seed": 42,
+ "sklearn_version": "1.5.2",
+ "numpy_version": "1.26.4",
+ "classes": [
+  "HEALTHY",
+  "OPEN_CIRCUIT",
+  "SHORT_CIRCUIT",
+  "VOLTAGE_DROP",
+  "LOOSE_CONNECTION",
+  "OVER_CURRENT",
+  "OVER_TEMPERATURE",
+  "SENSOR_FAILURE"
+ ]
+}

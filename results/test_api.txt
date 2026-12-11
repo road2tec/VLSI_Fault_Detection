@@ -1,0 +1,62 @@
+PASS  health: MongoDB and ML service connected
+PASS  protected route rejects anonymous request
+PASS  first run asks for administrator setup
+PASS  weak password rejected
+PASS  administrator created
+PASS  second setup blocked
+PASS  wrong password rejected
+PASS  operator injection in login rejected
+PASS  login returns token
+PASS  all 11 collections exist
+PASS  Socket.IO connects with token
+PASS  Socket.IO rejects bad token
+PASS  simulation HEALTHY: confirmed HEALTHY, relay closed
+PASS  simulation OPEN_CIRCUIT: confirmed OPEN_CIRCUIT, relay closed
+PASS  simulation SHORT_CIRCUIT: confirmed SHORT_CIRCUIT, relay open
+PASS  simulation VOLTAGE_DROP: confirmed VOLTAGE_DROP, relay closed
+PASS  simulation LOOSE_CONNECTION: confirmed LOOSE_CONNECTION, relay closed
+PASS  simulation OVER_CURRENT: confirmed OVER_CURRENT, relay open
+PASS  simulation OVER_TEMPERATURE: confirmed OVER_TEMPERATURE, relay open
+PASS  simulation SENSOR_FAILURE: confirmed SENSOR_FAILURE, relay open
+PASS  live events received {"reading":56,"alert":7,"fault":7,"relay":7,"device":0}
+PASS  self-test returned 8 results (8/8 correct)
+PASS  pagination
+PASS  fault filter and details
+PASS  severity filter
+PASS  search
+PASS  search input is regex-escaped
+PASS  date filter
+PASS  simulation records never appear as hardware
+PASS  CSV export
+PASS  reports aggregation
+PASS  live snapshot
+PASS  alert acknowledgement
+PASS  acknowledge all
+PASS  model metrics, labelled synthetic
+PASS  model info
+PASS  predict endpoint
+PASS  wrong device key rejected
+PASS  malformed telemetry rejected
+PASS  telemetry stored
+PASS  retransmission ignored
+PASS  hardware test session starts
+PASS  relay state follows ESP32 report
+PASS  relay log written
+PASS  two-point voltage calibration
+PASS  unsafe calibration rejected
+PASS  device downloads calibration
+PASS  calibration reset
+PASS  silent ESP32 marked disconnected
+PASS  device registered
+PASS  device renamed
+PASS  device removed
+PASS  operator account created
+PASS  password change
+PASS  operator cannot delete data
+PASS  user removed
+PASS  invalid setting rejected
+PASS  system status
+PASS  clear simulation records
+PASS  hardware records untouched by simulation clear
+
+0 failure(s)

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+<rect width="1100" height="520" fill="white"/>
+<text x="20" y="28" text-anchor="start" fill="#111" font-size="16" font-weight="600">System architecture</text>
+<rect x="20" y="70" width="200" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="120.0" y="103.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Circuit under test</text>
+<text x="120.0" y="119.0" text-anchor="middle" fill="#111" font-size="13">12 V load bank</text>
+<text x="120.0" y="135.0" text-anchor="middle" fill="#111" font-size="13">+ fault switches</text>
+<rect x="20" y="220" width="200" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="120.0" y="253.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Sensors</text>
+<text x="120.0" y="269.0" text-anchor="middle" fill="#111" font-size="13">divider, ACS712,</text>
+<text x="120.0" y="285.0" text-anchor="middle" fill="#111" font-size="13">LM35</text>
+<rect x="290" y="150" width="220" height="160" rx="4" fill="#eef2ff" stroke="#111" stroke-width="1.5"/>
+<text x="400.0" y="202.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">ESP32</text>
+<text x="400.0" y="218.0" text-anchor="middle" fill="#111" font-size="13">100 Hz sampling</text>
+<text x="400.0" y="234.0" text-anchor="middle" fill="#111" font-size="13">18 features / window</text>
+<text x="400.0" y="250.0" text-anchor="middle" fill="#111" font-size="13">on-board model.h</text>
+<text x="400.0" y="266.0" text-anchor="middle" fill="#111" font-size="13">trip + latch</text>
+<rect x="290" y="380" width="220" height="70" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="400.0" y="411.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Relay + reset button</text>
+<text x="400.0" y="427.0" text-anchor="middle" fill="#111" font-size="13">works without Wi-Fi</text>
+<rect x="600" y="150" width="200" height="160" rx="4" fill="#ecfdf5" stroke="#111" stroke-width="1.5"/>
+<text x="700.0" y="210.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Express backend</text>
+<text x="700.0" y="226.0" text-anchor="middle" fill="#111" font-size="13">:5000</text>
+<text x="700.0" y="242.0" text-anchor="middle" fill="#111" font-size="13">REST + Socket.IO</text>
+<text x="700.0" y="258.0" text-anchor="middle" fill="#111" font-size="13">JWT / device key</text>
+<rect x="880" y="70" width="200" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="980.0" y="103.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">Flask ML service</text>
+<text x="980.0" y="119.0" text-anchor="middle" fill="#111" font-size="13">127.0.0.1:8000</text>
+<text x="980.0" y="135.0" text-anchor="middle" fill="#111" font-size="13">scikit-learn models</text>
+<rect x="880" y="220" width="200" height="90" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="980.0" y="253.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">MongoDB</text>
+<text x="980.0" y="269.0" text-anchor="middle" fill="#111" font-size="13">local or Atlas</text>
+<text x="980.0" y="285.0" text-anchor="middle" fill="#111" font-size="13">11 collections</text>
+<rect x="600" y="380" width="200" height="70" rx="4" fill="#f8fafc" stroke="#111" stroke-width="1.5"/>
+<text x="700.0" y="411.0" text-anchor="middle" fill="#111" font-size="13" font-weight="600">React dashboard</text>
+<text x="700.0" y="427.0" text-anchor="middle" fill="#111" font-size="13">localhost:3000</text>
+<polyline points="120,160 120,220" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="220,265 290,265" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="400,310 400,380" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="290,415 240,415 240,130 220,130" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="510,230 600,230" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="555" y="222" text-anchor="middle" fill="#111" font-size="12">Wi-Fi HTTP</text>
+<polyline points="800,190 840,190 840,115 880,115" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="800,265 880,265" fill="none" stroke="#334155" stroke-width="2"/>
+<polyline points="700,310 700,380" fill="none" stroke="#334155" stroke-width="2"/>
+<text x="710" y="350" text-anchor="start" fill="#111" font-size="12">live updates</text>
+<text x="20" y="490" text-anchor="start" fill="#111" font-size="13">Simulation mode replaces the ESP32 and circuit with simulator.py inside the ML service; records are stored with mode = simulation.</text>
+</svg>

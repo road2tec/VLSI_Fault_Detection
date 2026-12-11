@@ -1,0 +1,30 @@
+Compiled with arduino-cli, esp32:esp32 core 4.0.0, board esp32:esp32:esp32 (compile only; NOT uploaded or run on hardware)
+
+== VLSI_Fault_Detection
+Sketch uses 1137157 bytes (86%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 54312 bytes (16%) of dynamic memory, leaving 273368 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+== test_current
+Sketch uses 298145 bytes (22%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 23320 bytes (7%) of dynamic memory, leaving 304360 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+== test_relay
+Sketch uses 291325 bytes (22%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 23208 bytes (7%) of dynamic memory, leaving 304472 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+== test_reset_button
+Sketch uses 291141 bytes (22%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 23208 bytes (7%) of dynamic memory, leaving 304472 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+== test_temperature
+Sketch uses 297785 bytes (22%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 23304 bytes (7%) of dynamic memory, leaving 304376 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+== test_voltage
+Sketch uses 297809 bytes (22%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 23304 bytes (7%) of dynamic memory, leaving 304376 bytes for local variables. Maximum is 327680 bytes.
+exit 0
+== test_wifi
+Sketch uses 1085929 bytes (82%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 51448 bytes (15%) of dynamic memory, leaving 276232 bytes for local variables. Maximum is 327680 bytes.
+exit 0

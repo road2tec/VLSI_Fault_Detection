@@ -1,0 +1,48 @@
+{
+ "sampling_hz": 100,
+ "window": 50,
+ "stride": 25,
+ "confirm_windows": 3,
+ "features": [
+  "v_mean",
+  "v_std",
+  "v_min",
+  "v_max",
+  "v_range",
+  "v_slope",
+  "i_mean",
+  "i_std",
+  "i_min",
+  "i_max",
+  "i_range",
+  "i_slope",
+  "t_mean",
+  "t_std",
+  "t_slope",
+  "r_eq",
+  "power",
+  "delta_t"
+ ],
+ "classes": [
+  "HEALTHY",
+  "OPEN_CIRCUIT",
+  "SHORT_CIRCUIT",
+  "VOLTAGE_DROP",
+  "LOOSE_CONNECTION",
+  "OVER_CURRENT",
+  "OVER_TEMPERATURE",
+  "SENSOR_FAILURE"
+ ],
+ "validation_limits": {
+  "v_min": -0.2,
+  "v_max": 15.8,
+  "i_min": -0.4,
+  "i_max": 3.5,
+  "t_min": 12.0,
+  "t_max": 105.0,
+  "xv_collapse": 0.3,
+  "xi_low": 0.08,
+  "xi_high": 0.8,
+  "bad_samples": 5
+ }
+}

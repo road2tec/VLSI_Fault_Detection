@@ -1,0 +1,44 @@
+Eight conditions, 200 unseen simulated windows each:
+PASS  HEALTHY           100.0% classified correctly
+PASS  OPEN_CIRCUIT       99.5% classified correctly
+PASS  SHORT_CIRCUIT     100.0% classified correctly
+PASS  VOLTAGE_DROP       81.0% classified correctly
+PASS  LOOSE_CONNECTION   97.0% classified correctly
+PASS  OVER_CURRENT       99.5% classified correctly
+PASS  OVER_TEMPERATURE   99.0% classified correctly
+PASS  SENSOR_FAILURE    100.0% classified correctly
+PASS  short feature vector rejected
+PASS  unknown condition rejected
+PASS  slope, R_eq guard and thermal rise
+PASS  features identical on 2000 windows (max rel diff 1.3e-17)
+PASS  sensor validity rule identical
+PASS  model.h and scikit-learn agree on class (0 mismatches)
+PASS  confidence matches (max diff 1.4e-06)
+
+Relay protection logic (firmware/protection.h):
+PASS  no action before 3 agreeing windows
+PASS  HEALTHY confirmed, relay stays closed
+PASS  no action before 3 agreeing windows
+PASS  OPEN_CIRCUIT confirmed, relay stays closed
+PASS  no action before 3 agreeing windows
+PASS  SHORT_CIRCUIT confirmed, relay opens
+PASS  no action before 3 agreeing windows
+PASS  VOLTAGE_DROP confirmed, relay stays closed
+PASS  no action before 3 agreeing windows
+PASS  LOOSE_CONNECTION confirmed, relay stays closed
+PASS  no action before 3 agreeing windows
+PASS  OVER_CURRENT confirmed, relay opens
+PASS  no action before 3 agreeing windows
+PASS  OVER_TEMPERATURE confirmed, relay opens
+PASS  no action before 3 agreeing windows
+PASS  SENSOR_FAILURE confirmed, relay opens
+PASS  interrupted fault run does not trip
+PASS  third consecutive window trips
+PASS  latch survives healthy windows (manual reset needed)
+PASS  reset refused while conditions unsafe
+PASS  reset accepted when safe
+PASS  reset ignored when not latched
+PASS  instant trip opens relay
+0 failure(s)
+
+0 failure(s)

@@ -1,0 +1,64 @@
+PASS  Login: first-run setup form
+PASS  Login: mismatch reported
+PASS  Login: account created, dashboard shown
+PASS  Login: sign out and sign in
+PASS  Simulation: "Healthy circuit" button -> dashboard state "Healthy circuit"
+PASS  Simulation: "Open circuit" button -> dashboard state "Open circuit"
+PASS  Simulation: "Voltage drop" button -> dashboard state "Healthy circuit"
+PASS  Simulation: "Loose connection" button -> dashboard state "Loose connection"
+PASS  Simulation: "Over-current" button -> dashboard state "Over-current"
+PASS  Simulation: "Short circuit" button -> dashboard state "Short circuit"
+PASS  Simulation: "Over-temperature" button -> dashboard state "Over-temperature"
+PASS  Simulation: "Sensor failure" button -> dashboard state "Sensor failure"
+PASS  Simulation: reset simulated relay
+PASS  Simulation: test all eight
+PASS  Simulation: stop
+PASS  Dashboard: all 13 cards present
+PASS  Dashboard: acknowledge one alert
+PASS  Dashboard: acknowledge all
+PASS  Light mode toggles
+PASS  Live: six real-time charts drawn
+PASS  Live: pause freezes data
+PASS  Live: resume updates without reload
+PASS  Circuit: current flow animated when healthy
+PASS  Circuit: flow stops when relay opens
+PASS  History: category filter
+PASS  History: severity filter and search
+PASS  History: CSV export downloads
+PASS  History: "Sensor readings" tab lists records
+PASS  History: "Alerts" tab lists records
+PASS  History: "Relay log" tab lists records
+PASS  History: "Predictions" tab lists records
+PASS  History: "Fault events" tab lists records
+PASS  History: next page
+PASS  History: previous page
+PASS  Analysis: metrics shown
+PASS  Analysis: results labelled synthetic
+PASS  Analysis: no hardware results claimed
+PASS  Analysis: model switch
+PASS  Reports: charts drawn from MongoDB
+PASS  Reports: Readings CSV
+PASS  Reports: Faults CSV
+PASS  Reports: date filter
+PASS  Reports: print
+PASS  Hardware mode: grey disconnected state, no simulated values
+PASS  Hardware mode: simulation records not shown
+PASS  Hardware mode: live update when device reports
+PASS  Hardware: show key
+PASS  Hardware: start recording
+PASS  Hardware: stop recording
+PASS  Calibration: compute and save
+PASS  Calibration: add point
+PASS  Calibration: reset
+PASS  Devices: register
+PASS  Devices: edit and save
+PASS  Devices: remove with confirmation
+PASS  Settings: save
+PASS  Settings: change password
+PASS  Settings: add user
+PASS  Settings: remove user
+PASS  Settings: clear data with confirmation
+PASS  Responsive: no horizontal page overflow at 390 px 
+PASS  No JavaScript errors in the browser console
+
+0 failure(s)
